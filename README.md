@@ -1,16 +1,13 @@
-# Hello, I'm Chris 👋
+# Hi, I'm Chris 👋
 
-I'm a senior software engineer at [STV News](https://news.stv.tv) working across our websites, apps and infrastructure.
+I'm a hands-on engineering manager in Glasgow.
 
-Most of my day-to-day work is PHP, Laravel, WordPress, JavaScript and AWS. I spend a lot of time building and maintaining the systems behind STV News, from mobile apps and publishing tools to deployments and platform infrastructure.
+I lead a team and still write code day to day, mostly PHP, Laravel (with Rust and Go now), WordPress, JavaScript and AWS. Lately I've been deep in AI and automation, contract-first APIs with end-to-end type safety, and infrastructure as code, with a bit of Swift on the side.
 
-Lately I've been working on things like:
-- modernising legacy WordPress systems
-- consent management and advertising integrations
-- AI-assisted developer workflows and tooling
-- improving deployment and infrastructure workflows
-- building small tools and products outside of work
+### Projects
 
-I enjoy solving practical problems, simplifying messy systems, and building things that are straightforward to maintain long term.
+- **[Log Anything](https://chrissy.dev/projects/log-anything/)**: a tiny native iPhone app for logging when things happen. Open, tap, logged. Now [on the App Store](https://apps.apple.com/us/app/log-anything-tap-to-log/id6827158332).
 
-Outside work I'm usually running, hiking, or tinkering with side projects.
+Outside work I'm usually running, hiking or spending time with family.
+
+[chrissy.dev](https://chrissy.dev) · [LinkedIn](https://linkedin.com/in/chrissydotdev) · [Bluesky](https://bsky.app/profile/chrissy.dev)
